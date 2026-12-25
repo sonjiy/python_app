@@ -18,7 +18,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-YOUTUBE_API_KEY = os.getenv("AIzaSyAVj80ImggzDSwUhSHLX15IhpHnToGbOzc")
+YOUTUBE_API_KEY = os.getenv("YOUTUBE_API_KEY")
 
 YOUTUBE_SEARCH_URL = (
     "https://www.googleapis.com/youtube/v3/search"
